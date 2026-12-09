@@ -1,3 +1,12 @@
+curl (8.14.1-2+deb13u4deepin21) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-111480 (unknown) - cw-out: avoid nested flush
+    when unpausing from a callback   Upstream:
+    https://github.com/curl/curl/commit/e88cd7e106abda8404303879e09e2e41
+    83b30bb7
+
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 22:59:56 +0800
+
 curl (8.14.1-2+deb13u4deepin20) unstable; urgency=medium
 
   * fix(cve): CVE-2026-19931 - Negotiate ambient user connection reuse
