@@ -8,6 +8,11 @@ curl (8.14.1-2+deb13u4deepin21) unstable; urgency=medium
     generated cookie jar rows   Upstream:
     https://github.com/curl/curl/commit/7d64440abba37e3d8039fe663d3edc84
     f582ce92
+  * fix(cve): CVE-2026-111951 (unknown) - tool_cb_hdr: do not truncate
+    existing file on filename-less Content-Disposition header
+    Upstream:
+    https://github.com/curl/curl/commit/631ed306872956f86617df9b5664614e
+    8a2dee54
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 22:59:56 +0800
 
