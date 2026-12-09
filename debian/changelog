@@ -4,6 +4,10 @@ curl (8.14.1-2+deb13u4deepin21) unstable; urgency=medium
     when unpausing from a callback   Upstream:
     https://github.com/curl/curl/commit/e88cd7e106abda8404303879e09e2e41
     83b30bb7
+  * fix(cve): CVE-2026-111481 (unknown) - cookie: reload complete self-
+    generated cookie jar rows   Upstream:
+    https://github.com/curl/curl/commit/7d64440abba37e3d8039fe663d3edc84
+    f582ce92
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 22:59:56 +0800
 
