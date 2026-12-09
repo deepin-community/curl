@@ -25,6 +25,10 @@ curl (8.14.1-2+deb13u4deepin21) unstable; urgency=medium
     MIME when set   Upstream:
     https://github.com/curl/curl/commit/f26b3ac90bb343fe426cab40ed775dd6
     61248502
+  * fix(cve): CVE-2026-124333 (unknown) - TLS: improve the pinned key
+    handling   Upstream:
+    https://github.com/curl/curl/commit/20a80facfdec865c76daca9cab82aaf5
+    a94530cd
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 22:59:56 +0800
 
