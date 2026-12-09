@@ -17,6 +17,10 @@ curl (8.14.1-2+deb13u4deepin21) unstable; urgency=medium
     rewind when a new transfer starts   Upstream:
     https://github.com/curl/curl/commit/acf8a65be79d0757f592f33662aea0d2
     72b744f0
+  * fix(cve): CVE-2026-115528 (unknown) - wolfssl: require a peer
+    certificate when verifying   Upstream:
+    https://github.com/curl/curl/commit/51336038bf06d25c09f18aa8a55307fc
+    78252d81.patch
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 22:59:56 +0800
 
