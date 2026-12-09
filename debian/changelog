@@ -13,6 +13,10 @@ curl (8.14.1-2+deb13u4deepin21) unstable; urgency=medium
     Upstream:
     https://github.com/curl/curl/commit/631ed306872956f86617df9b5664614e
     8a2dee54
+  * fix(cve): CVE-2026-111954 (unknown) - transfer: drop a pending read
+    rewind when a new transfer starts   Upstream:
+    https://github.com/curl/curl/commit/acf8a65be79d0757f592f33662aea0d2
+    72b744f0
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 22:59:56 +0800
 
