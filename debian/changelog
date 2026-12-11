@@ -33,6 +33,10 @@ curl (8.14.1-2+deb13u4deepin21) unstable; urgency=medium
     Upstream:
     https://github.com/curl/curl/commit/4b25afa16e1e3708bcacb2cd343eb3d5
     c434be22
+  * fix(cve): CVE-2026-111950 (unknown) - vtls_scache: add scheme name
+    to session key   Upstream:
+    https://github.com/curl/curl/commit/5d4eaac8f222643a1a59f3567e0e5849
+    8388d4fe
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 22:59:56 +0800
 
