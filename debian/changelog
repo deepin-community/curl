@@ -45,6 +45,10 @@ curl (8.14.1-2+deb13u4deepin21) unstable; urgency=medium
     providers   Upstream:
     https://github.com/curl/curl/commit/2c5f9c8ac0168e6dee7b5738d331f550
     3cc730bc
+  * fix(cve): CVE-2026-111482 (unknown) - libssh2: make the knownhost
+    name check also verify length   Upstream:
+    https://github.com/curl/curl/commit/a978dfa5e3acfa6c0c56fac3b8899b35
+    4b15b00f
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 22:59:56 +0800
 
