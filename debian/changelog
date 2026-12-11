@@ -41,6 +41,10 @@ curl (8.14.1-2+deb13u4deepin21) unstable; urgency=medium
     in shared credential refcount   Upstream:
     https://github.com/curl/curl/commit/144677b32568baf61212eaa6bf05cb3d
     8c824ef1
+  * fix(cve): CVE-2026-111952 (unknown) - openssl: avoid CA caching for
+    providers   Upstream:
+    https://github.com/curl/curl/commit/2c5f9c8ac0168e6dee7b5738d331f550
+    3cc730bc
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 22:59:56 +0800
 
