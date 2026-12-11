@@ -1,3 +1,57 @@
+curl (8.14.1-2+deb13u4deepin21) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-111480 (unknown) - cw-out: avoid nested flush
+    when unpausing from a callback   Upstream:
+    https://github.com/curl/curl/commit/e88cd7e106abda8404303879e09e2e41
+    83b30bb7
+  * fix(cve): CVE-2026-111481 (unknown) - cookie: reload complete self-
+    generated cookie jar rows   Upstream:
+    https://github.com/curl/curl/commit/7d64440abba37e3d8039fe663d3edc84
+    f582ce92
+  * fix(cve): CVE-2026-111951 (unknown) - tool_cb_hdr: do not truncate
+    existing file on filename-less Content-Disposition header
+    Upstream:
+    https://github.com/curl/curl/commit/631ed306872956f86617df9b5664614e
+    8a2dee54
+  * fix(cve): CVE-2026-111954 (unknown) - transfer: drop a pending read
+    rewind when a new transfer starts   Upstream:
+    https://github.com/curl/curl/commit/acf8a65be79d0757f592f33662aea0d2
+    72b744f0
+  * fix(cve): CVE-2026-115528 (unknown) - wolfssl: require a peer
+    certificate when verifying   Upstream:
+    https://github.com/curl/curl/commit/51336038bf06d25c09f18aa8a55307fc
+    78252d81.patch
+  * fix(cve): CVE-2026-125700 (unknown) - setopt: clear the headers from
+    MIME when set   Upstream:
+    https://github.com/curl/curl/commit/f26b3ac90bb343fe426cab40ed775dd6
+    61248502
+  * fix(cve): CVE-2026-124333 (unknown) - TLS: improve the pinned key
+    handling   Upstream:
+    https://github.com/curl/curl/commit/20a80facfdec865c76daca9cab82aaf5
+    a94530cd
+  * fix(cve): CVE-2026-124334 (medium) - scp: upload reliability
+    Upstream:
+    https://github.com/curl/curl/commit/4b25afa16e1e3708bcacb2cd343eb3d5
+    c434be22
+  * fix(cve): CVE-2026-111950 (unknown) - vtls_scache: add scheme name
+    to session key   Upstream:
+    https://github.com/curl/curl/commit/5d4eaac8f222643a1a59f3567e0e5849
+    8388d4fe
+  * fix(cve): CVE-2026-124335 (unknown) - schannel: fix race condition
+    in shared credential refcount   Upstream:
+    https://github.com/curl/curl/commit/144677b32568baf61212eaa6bf05cb3d
+    8c824ef1
+  * fix(cve): CVE-2026-111952 (unknown) - openssl: avoid CA caching for
+    providers   Upstream:
+    https://github.com/curl/curl/commit/2c5f9c8ac0168e6dee7b5738d331f550
+    3cc730bc
+  * fix(cve): CVE-2026-111482 (unknown) - libssh2: make the knownhost
+    name check also verify length   Upstream:
+    https://github.com/curl/curl/commit/a978dfa5e3acfa6c0c56fac3b8899b35
+    4b15b00f
+
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 22:59:56 +0800
+
 curl (8.14.1-2+deb13u4deepin20) unstable; urgency=medium
 
   * fix(cve): CVE-2026-19931 - Negotiate ambient user connection reuse
