@@ -105,6 +105,10 @@ curl (8.14.1-2+deb13u4deepin20) unstable; urgency=medium
     recursive to avoid stack overflow   Upstream:
     https://github.com/curl/curl/commit/d7546809d5bd548b69ec49fca26565c8
     f6f0d344
+  * fix(cve): CVE-2026-111878 (unknown) - urldata: move OpenSSL provider
+    state to OpenSSL context struct   Upstream:
+    https://github.com/curl/curl/commit/ec0a5d1b060f63336efb93134635cf46
+    ebda920a
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 22 Sep 2026 11:50:00 +0800
 
